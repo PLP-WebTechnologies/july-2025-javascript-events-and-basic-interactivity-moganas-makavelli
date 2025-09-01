@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Interactive Web Pages with JavaScript</h1>
+        <button id="theme-toggle">☀️/🌙 Toggle Dark Mode</button>
+    </header>
+
+    <main>
+
+        <section class="interactive-section">
+            <h2>Interactive Features</h2>
+
+            <div class="feature-container">
+                <p>Click the button in the header to toggle between light and dark themes.</p>
+
+                <h3>Collapsible FAQ</h3>
+                <div class="faq-item">
+                    <h4 class="faq-question">What is JavaScript used for?</h4>
+                    <p class="faq-answer hidden">JavaScript is a programming language used to make web pages
+                        interactive. It allows you to create dynamic content, handle events, and validate forms on the
+                        client-side.</p>
+                </div>
+                <div class="faq-item">
+                    <h4 class="faq-question">What is the DOM?</h4>
+                    <p class="faq-answer hidden">The DOM, or Document Object Model, is a programming interface for web
+                        documents. It represents the page so that programs can change the document structure, style, and
+                        content.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Sign Up for Our Newsletter</h2>
+            <form id="signup-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                    <span class="error-message" id="name-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                    <span class="error-message" id="email-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password">
+                    <span class="error-message" id="password-error"></span>
+                </div>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
